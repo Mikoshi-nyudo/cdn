@@ -8023,259 +8023,6 @@
     <url>http://www.nowplayer.now.com</url>
     <display-name lang="en">beIN SPORTS 1</display-name>
   </channel>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204082000 +0000" stop="20261204085000 +0000">
-    <title lang="en">Serie A Full Impact 2026/27</title>
-    <sub-title lang="en">Matchday 13</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">ISA/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E13</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204085000 +0000" stop="20261204092500 +0000">
-    <title lang="en">Formula 1 Highlights 2026</title>
-    <sub-title lang="en">FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">F1/Motorsports/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E23</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204092500 +0000" stop="20261204103000 +0000">
-    <title lang="en">Formula 1 Practice 2026</title>
-    <sub-title lang="en">FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 Practice 1</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">F1/Motorsports/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E58</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204103000 +0000" stop="20261204105800 +0000">
-    <title lang="en">Gearing Up 2026</title>
-    <sub-title lang="en">December</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E11</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204105800 +0000" stop="20261204113000 +0000">
-    <title lang="en">FIA Formula 2 Championship Qualifying 2026</title>
-    <sub-title lang="en">Yas Marina, Abu Dhabi</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Motorsports/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E14</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204113000 +0000" stop="20261204114500 +0000">
-    <title lang="en">Chasing the Dream 8</title>
-    <sub-title lang="en">Doha, Qatar</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E15</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204114500 +0000" stop="20261204115500 +0000">
-    <title lang="en">Serie A Club Classic Archive E18 -Milan vs Inter</title>
-    <sub-title lang="en">2020/21</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">- 2020/21</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204115500 +0000" stop="20261204122500 +0000">
-    <title lang="en">ONE Weekly 2026</title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E49</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204122500 +0000" stop="20261204125500 +0000">
-    <title lang="en">Inside Serie A 2026/27</title>
-    <sub-title lang="en">Matchday 14</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">ISA/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E15</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204125500 +0000" stop="20261204140000 +0000">
-    <title lang="en">Formula 1 Practice 2026</title>
-    <sub-title lang="en">FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 Practice 2</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">F1/Motorsports/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E59</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204140000 +0000" stop="20261204141500 +0000">
-    <title lang="en">Chasing the Dream 8</title>
-    <sub-title lang="en">Doha, Qatar</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E15</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204141500 +0000" stop="20261204151500 +0000">
-    <title lang="en">The F1 Show 2026</title>
-    <sub-title lang="en">FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">F1/Motorsports/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E18</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204151500 +0000" stop="20261204154500 +0000">
-    <title lang="en">Inside Serie A 2026/27</title>
-    <sub-title lang="en">Matchday 14</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">ISA/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E15</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204154500 +0000" stop="20261204161500 +0000">
-    <title lang="en">Serie A Full Impact 2026/27</title>
-    <sub-title lang="en">Matchday 13</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">ISA/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E13</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204161500 +0000" stop="20261204165000 +0000">
-    <title lang="en">Mini Match - Serie A 2026/27</title>
-    <sub-title lang="en">Roma vs Monza</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">ISA/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E63</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204165000 +0000" stop="20261204172000 +0000">
-    <title lang="en">Inside Serie A 2026/27</title>
-    <sub-title lang="en">Matchday 14</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">ISA/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E15</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204172000 +0000" stop="20261204193800 +0000">
-    <title lang="en">Bundesliga 2 2026/27</title>
-    <sub-title lang="en">Energie Cottbus vs Osnabruck</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">International/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E119</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204193800 +0000" stop="20261204214500 +0000">
-    <title lang="en">Serie A 2026/27</title>
-    <sub-title lang="en">Bologna vs Roma</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">ISA/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E131</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204214500 +0000" stop="20261204220000 +0000">
-    <title lang="en">Serie A Club Classic Archive E7 -Milan vs Juventus</title>
-    <sub-title lang="en">2019/20</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">- 2019/20</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204220000 +0000" stop="20261204230000 +0000">
-    <title lang="en">SailGP Highlights 2026</title>
-    <sub-title lang="en">Abu Dhabi, UAE</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E13</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204230000 +0000" stop="20261204233000 +0000">
-    <title lang="en">Racing On The Edge</title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">S6 E7</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261204233000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Inside Sailing 2026</title>
-    <sub-title lang="en">December</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E11</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261205000000 +0000" stop="20261205010000 +0000">
-    <title lang="en">Formula 1 Practice 2026</title>
-    <sub-title lang="en">FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 Practice 1</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">F1/Motorsports/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E58</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261205010000 +0000" stop="20261205020000 +0000">
-    <title lang="en">Formula 1 Practice 2026</title>
-    <sub-title lang="en">FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 Practice 2</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">F1/Motorsports/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E59</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261205020000 +0000" stop="20261205040000 +0000">
-    <title lang="en">Serie A 2026/27</title>
-    <sub-title lang="en">Bologna vs Roma</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">ISA/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E131</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261205040000 +0000" stop="20261205043000 +0000">
-    <title lang="en">Racing On The Edge</title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">S6 E7</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261205043000 +0000" stop="20261205050000 +0000">
-    <title lang="en">Inside Sailing 2026</title>
-    <sub-title lang="en">December</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E11</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261205050000 +0000" stop="20261205051500 +0000">
-    <title lang="en">Chasing the Dream 8</title>
-    <sub-title lang="en">Doha, Qatar</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E15</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261205051500 +0000" stop="20261205060000 +0000">
-    <title lang="en">FIA Formula 2 Championship Practice 2026</title>
-    <sub-title lang="en">Yas Marina, Abu Dhabi</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Motorsports/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E14</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261205060000 +0000" stop="20261205063000 +0000">
-    <title lang="en">FIA Formula 2 Championship Qualifying 2026</title>
-    <sub-title lang="en">Yas Marina, Abu Dhabi</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Motorsports/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E14</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261205063000 +0000" stop="20261205073000 +0000">
-    <title lang="en">Formula 1 Practice 2026</title>
-    <sub-title lang="en">FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 Practice 1</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">F1/Motorsports/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E58</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.1.hk" start="20261205073000 +0000" stop="20261205083000 +0000">
-    <title lang="en">Formula 1 Practice 2026</title>
-    <sub-title lang="en">FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 Practice 2</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">F1/Motorsports/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
-    <episode-num system="onscreen">E59</episode-num>
-  </programme>
   <programme channel="beIN.SPORTS.1.hk" start="20261205083000 +0000" stop="20261205102500 +0000">
     <title lang="en">Serie A 2026/27</title>
     <sub-title lang="en">Bologna vs Roma</sub-title>
@@ -8699,157 +8446,168 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
     <episode-num system="onscreen">E8</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204081000 +0000" stop="20261204083500 +0000">
-    <title lang="en">HSBC SVNS Series 2027 -France vs South Africa 3rd Place Play-off</title>
-    <sub-title lang="en">Dubai Day 2, Men</sub-title>
+  <programme channel="beIN.SPORTS.1.hk" start="20261207163000 +0000" stop="20261207170000 +0000">
+    <title lang="en">LFC Trending 2026/27</title>
     <category lang="en">Sports</category>
-    <category lang="en">Rugby/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-    <episode-num system="onscreen">- Dubai Day 2, Men</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204083500 +0000" stop="20261204090000 +0000">
-    <title lang="en">HSBC SVNS Series 2027 -Japan vs New Zealand Cup Final</title>
-    <sub-title lang="en">Dubai Day 2, Women</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Rugby/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-    <episode-num system="onscreen">- Dubai Day 2, Women</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204090000 +0000" stop="20261204093000 +0000">
-    <title lang="en">HSBC SVNS Series 2027 -Argentina vs Fiji Cup Final</title>
-    <sub-title lang="en">Dubai Day 2, Men</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Rugby/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-    <episode-num system="onscreen">- Dubai Day 2, Men</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204093000 +0000" stop="20261204103000 +0000">
-    <title lang="en">Bundesliga Highlights 2026/27</title>
-    <sub-title lang="en">Matchday 11</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">German/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204103000 +0000" stop="20261204110000 +0000">
-    <title lang="en">Bundesliga Weekly 2026/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">German/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-    <episode-num system="onscreen">E15</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204110000 +0000" stop="20261204130000 +0000">
-    <title lang="en">PSG TV 2026/27</title>
-    <sub-title lang="en">PSG vs Lorient</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">International/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204130000 +0000" stop="20261204133000 +0000">
-    <title lang="en">ONE Weekly 2026</title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-    <episode-num system="onscreen">E49</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204133000 +0000" stop="20261204163000 +0000">
-    <title lang="en">ONE Friday Fights 2026</title>
-    <sub-title lang="en">OFF 181</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Others/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204163000 +0000" stop="20261204165000 +0000">
-    <title lang="en">Bundesliga Clubs 2026/27</title>
-    <sub-title lang="en">Paderborn</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">German/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204165000 +0000" stop="20261204172000 +0000">
-    <title lang="en">Bundesliga Weekly 2026/27</title>
-    <category lang="en">Sports</category>
-    <category lang="en">German/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-    <episode-num system="onscreen">E15</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204172000 +0000" stop="20261204192500 +0000">
-    <title lang="en">Bundesliga 2 2026/27</title>
-    <sub-title lang="en">Arminia Bielefeld vs Dynamo Dresden</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">International/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204192500 +0000" stop="20261204213000 +0000">
-    <title lang="en">Bundesliga 2026/27</title>
-    <sub-title lang="en">Bayern vs Paderborn</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">German/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204213000 +0000" stop="20261204220000 +0000">
-    <title lang="en">Fastzone 2026</title>
-    <category lang="en">Sports</category>
-    <category lang="en">Motorsports</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-    <episode-num system="onscreen">E34</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204220000 +0000" stop="20261204230000 +0000">
-    <title lang="en">HSBC SVNS Series Highlights 2027</title>
-    <sub-title lang="en">Dubai</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">Rugby</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261204230000 +0000" stop="20261205005000 +0000">
-    <title lang="en">Bundesliga 2 2026/27</title>
-    <sub-title lang="en">Energie Cottbus vs Osnabruck</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">International/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261205005000 +0000" stop="20261205024000 +0000">
-    <title lang="en">Bundesliga 2026/27</title>
-    <sub-title lang="en">Bayern vs Paderborn</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">German/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-  </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261205024000 +0000" stop="20261205025000 +0000">
-    <title lang="en">Bundesliga Goals</title>
-    <sub-title lang="en">Top 10 Fastest Goals</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">German/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
+    <category lang="en">Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
     <episode-num system="onscreen">E16</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261205025000 +0000" stop="20261205035000 +0000">
-    <title lang="en">Ferrari Challenge Europe Highlights 2026</title>
-    <sub-title lang="en">Barcelona Finals I</sub-title>
+  <programme channel="beIN.SPORTS.1.hk" start="20261207170000 +0000" stop="20261207172300 +0000">
+    <title lang="en">Serie A Special</title>
     <category lang="en">Sports</category>
-    <category lang="en">Motorsports</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-    <episode-num system="onscreen">E7</episode-num>
+    <category lang="en">Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261205035000 +0000" stop="20261205060500 +0000">
-    <title lang="en">Macau Grand Prix Highlights 2026</title>
-    <sub-title lang="en">FIA World Cup Combined Highlights</sub-title>
+  <programme channel="beIN.SPORTS.1.hk" start="20261207172300 +0000" stop="20261207193800 +0000">
+    <title lang="en">Serie A 2026/27</title>
+    <sub-title lang="en">Venezia vs Sassuolo</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">Motorsports</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
+    <category lang="en">ISA/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E139</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261205060500 +0000" stop="20261205075500 +0000">
-    <title lang="en">Bundesliga 2026/27</title>
-    <sub-title lang="en">Bayern vs Paderborn</sub-title>
+  <programme channel="beIN.SPORTS.1.hk" start="20261207193800 +0000" stop="20261207214500 +0000">
+    <title lang="en">Serie A 2026/27</title>
+    <sub-title lang="en">Fiorentina vs Cagliari</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">German/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
+    <category lang="en">ISA/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E140</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261205075500 +0000" stop="20261205082500 +0000">
-    <title lang="en">Bundesliga Special 2026/27</title>
-    <sub-title lang="en">Best of November</sub-title>
+  <programme channel="beIN.SPORTS.1.hk" start="20261207214500 +0000" stop="20261207221500 +0000">
+    <title lang="en">Racing On The Edge</title>
     <category lang="en">Sports</category>
-    <category lang="en">German/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
+    <category lang="en">Others</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">S6 E7</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261207221500 +0000" stop="20261207231500 +0000">
+    <title lang="en">SailGP Highlights 2026</title>
+    <sub-title lang="en">Abu Dhabi, UAE</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Others</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261207231500 +0000" stop="20261208011000 +0000">
+    <title lang="en">Serie A 2026/27</title>
+    <sub-title lang="en">Venezia vs Sassuolo</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">ISA/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E139</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208011000 +0000" stop="20261208030000 +0000">
+    <title lang="en">Serie A 2026/27</title>
+    <sub-title lang="en">Fiorentina vs Cagliari</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">ISA/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E140</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208030000 +0000" stop="20261208033000 +0000">
+    <title lang="en">Mini Match - Serie A 2026/27</title>
+    <sub-title lang="en">Bologna vs Roma</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">ISA/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E66</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208033000 +0000" stop="20261208040000 +0000">
+    <title lang="en">Mini Match - Serie A 2026/27</title>
+    <sub-title lang="en">Frosinone vs Inter</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">ISA/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E67</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208040000 +0000" stop="20261208043000 +0000">
+    <title lang="en">Mini Match - Serie A 2026/27</title>
+    <sub-title lang="en">Napoli vs Lecce</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">ISA/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E68</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208043000 +0000" stop="20261208044500 +0000">
+    <title lang="en">Serie A Club Classic Archive E13 -Milan vs Juventus</title>
+    <sub-title lang="en">2020/21</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">- 2020/21</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208044500 +0000" stop="20261208064500 +0000">
+    <title lang="en">LFCTV 2026/27</title>
+    <sub-title lang="en">Chelsea vs Liverpool</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E16</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208064500 +0000" stop="20261208071500 +0000">
+    <title lang="en">LFCTV Highlights 2026/27</title>
+    <sub-title lang="en">Liverpool vs Sunderland</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E8</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208071500 +0000" stop="20261208074900 +0000">
+    <title lang="en">LFC Trending 2026/27</title>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E16</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208074900 +0000" stop="20261208093000 +0000">
+    <title lang="en">IFF Men's World Floorball Championships 2026</title>
+    <sub-title lang="en">Japan vs Philippines</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Others/Match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E20</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208093000 +0000" stop="20261208103500 +0000">
+    <title lang="en">FIA Formula 2 Championship Feature Race 2026</title>
+    <sub-title lang="en">Yas Marina, Abu Dhabi</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">Motorsports/Match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E14</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208103500 +0000" stop="20261208110500 +0000">
+    <title lang="en">Mini Match - Serie A 2026/27</title>
+    <sub-title lang="en">Milan vs Parma</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">ISA/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E70</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208110500 +0000" stop="20261208125500 +0000">
+    <title lang="en">Serie A 2026/27</title>
+    <sub-title lang="en">Fiorentina vs Cagliari</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">ISA/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">E140</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208125500 +0000" stop="20261208145500 +0000">
+    <title lang="en">UEFA Youth League 2026/27 E21 -Napoli vs Club Brugge</title>
+    <sub-title lang="en">MD6</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UYL/Soccer/Match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">- MD6</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.1.hk" start="20261208145500 +0000" stop="20261208170000 +0000">
+    <title lang="en">UEFA Youth League 2026/27 E22 -Bayern vs Slavia Prague</title>
+    <sub-title lang="en">MD6</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UYL/Soccer/Match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch638_160_115" />
+    <episode-num system="onscreen">- MD6</episode-num>
   </programme>
   <programme channel="beIN.SPORTS.2.hk" start="20261205082500 +0000" stop="20261205085000 +0000">
     <title lang="en">HSBC SVNS Series 2027</title>
@@ -9235,14 +8993,14 @@
     <category lang="en">International/Match/Soccer</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261206232000 +0000" stop="20261207000000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261206232000 +0000" stop="20261206235000 +0000">
     <title lang="en">Bundesliga Special 2026/27</title>
     <sub-title lang="en">Best of November</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">German/Soccer</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207000000 +0000" stop="20261207002500 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261206235000 +0000" stop="20261207001500 +0000">
     <title lang="en">HSBC SVNS Series 2027 -Cup SF 1</title>
     <sub-title lang="en">Cape Town Day 2, Men</sub-title>
     <category lang="en">Sports</category>
@@ -9250,7 +9008,7 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Men</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207002500 +0000" stop="20261207005000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207001500 +0000" stop="20261207004000 +0000">
     <title lang="en">HSBC SVNS Series 2027 -Cup SF 2</title>
     <sub-title lang="en">Cape Town Day 2, Men</sub-title>
     <category lang="en">Sports</category>
@@ -9258,7 +9016,7 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Men</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207005000 +0000" stop="20261207011500 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207004000 +0000" stop="20261207010500 +0000">
     <title lang="en">HSBC SVNS Series 2027 -7th Place Play-off</title>
     <sub-title lang="en">Cape Town Day 2, Women</sub-title>
     <category lang="en">Sports</category>
@@ -9266,7 +9024,7 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Women</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207011500 +0000" stop="20261207014000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207010500 +0000" stop="20261207013000 +0000">
     <title lang="en">HSBC SVNS Series 2027 -7th Place Play-off</title>
     <sub-title lang="en">Cape Town Day 2, Men</sub-title>
     <category lang="en">Sports</category>
@@ -9274,14 +9032,14 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Men</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207014000 +0000" stop="20261207033000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207013000 +0000" stop="20261207032000 +0000">
     <title lang="en">Bundesliga 2026/27</title>
     <sub-title lang="en">Schalke vs Dortmund</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">German/Match/Soccer</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207033000 +0000" stop="20261207035500 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207032000 +0000" stop="20261207034500 +0000">
     <title lang="en">HSBC SVNS Series 2027 -5th Place Play-off</title>
     <sub-title lang="en">Cape Town Day 2, Women</sub-title>
     <category lang="en">Sports</category>
@@ -9289,7 +9047,7 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Women</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207035500 +0000" stop="20261207042000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207034500 +0000" stop="20261207041000 +0000">
     <title lang="en">HSBC SVNS Series 2027 -5th Place Play-off</title>
     <sub-title lang="en">Cape Town Day 2, Men</sub-title>
     <category lang="en">Sports</category>
@@ -9297,7 +9055,7 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Men</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207042000 +0000" stop="20261207044500 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207041000 +0000" stop="20261207043500 +0000">
     <title lang="en">HSBC SVNS Series 2027 -3rd Place Play-off</title>
     <sub-title lang="en">Cape Town Day 2, Women</sub-title>
     <category lang="en">Sports</category>
@@ -9305,7 +9063,7 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Women</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207044500 +0000" stop="20261207051000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207043500 +0000" stop="20261207051000 +0000">
     <title lang="en">HSBC SVNS Series 2027 -3rd Place Play-off</title>
     <sub-title lang="en">Cape Town Day 2, Men</sub-title>
     <category lang="en">Sports</category>
@@ -9313,7 +9071,7 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Men</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207051000 +0000" stop="20261207053500 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207051000 +0000" stop="20261207052500 +0000">
     <title lang="en">HSBC SVNS Series 2027 -Cup Final</title>
     <sub-title lang="en">Cape Town Day 2, Women</sub-title>
     <category lang="en">Sports</category>
@@ -9321,7 +9079,7 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Women</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207053500 +0000" stop="20261207060000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207052500 +0000" stop="20261207055000 +0000">
     <title lang="en">HSBC SVNS Series 2027 -Cup Final</title>
     <sub-title lang="en">Cape Town Day 2, Men</sub-title>
     <category lang="en">Sports</category>
@@ -9329,30 +9087,28 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Men</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207060000 +0000" stop="20261207070000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207055000 +0000" stop="20261207065000 +0000">
     <title lang="en">Ferrari Challenge Europe Highlights 2026</title>
     <sub-title lang="en">Barcelona Finals I</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">Motorsports</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-    <episode-num system="onscreen">E7</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207070000 +0000" stop="20261207074900 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207065000 +0000" stop="20261207074900 +0000">
     <title lang="en">Ferrari Challenge Europe Highlights 2026</title>
     <sub-title lang="en">Barcelona Finals II</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">Motorsports</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
-    <episode-num system="onscreen">E8</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207074900 +0000" stop="20261207084500 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207074900 +0000" stop="20261207093000 +0000">
     <title lang="en">IFF Men's World Floorball Championships 2026</title>
     <sub-title lang="en">Slovenia vs Estonia</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">Others/Match</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207084500 +0000" stop="20261207091000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207093000 +0000" stop="20261207095500 +0000">
     <title lang="en">HSBC SVNS Series 2027 -5th Place SF 1</title>
     <sub-title lang="en">Cape Town Day 2, Women</sub-title>
     <category lang="en">Sports</category>
@@ -9360,7 +9116,7 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Women</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207091000 +0000" stop="20261207093500 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207095500 +0000" stop="20261207102000 +0000">
     <title lang="en">HSBC SVNS Series 2027 -5th Place SF 2</title>
     <sub-title lang="en">Cape Town Day 2, Women</sub-title>
     <category lang="en">Sports</category>
@@ -9368,7 +9124,7 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Women</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207093500 +0000" stop="20261207104900 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207102000 +0000" stop="20261207104900 +0000">
     <title lang="en">HSBC SVNS Series 2027 -5th Place SF 1</title>
     <sub-title lang="en">Cape Town Day 2, Men</sub-title>
     <category lang="en">Sports</category>
@@ -9376,35 +9132,35 @@
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
     <episode-num system="onscreen">- Cape Town Day 2, Men</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207104900 +0000" stop="20261207113000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207104900 +0000" stop="20261207123000 +0000">
     <title lang="en">IFF Men's World Floorball Championships 2026</title>
     <sub-title lang="en">Slovakia vs Germany</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">Others/Match</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207113000 +0000" stop="20261207120000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207123000 +0000" stop="20261207124500 +0000">
     <title lang="en">Bundesliga Goals</title>
     <sub-title lang="en">Harry Kane 102 Goals in 100 games</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">German/Soccer</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207120000 +0000" stop="20261207130000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207124500 +0000" stop="20261207131500 +0000">
     <title lang="en">Mini Match - Bundesliga 2026/27</title>
     <sub-title lang="en">Bayern vs Paderborn</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">German/Soccer</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207130000 +0000" stop="20261207143000 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207131500 +0000" stop="20261207134500 +0000">
     <title lang="en">Mini Match - Bundesliga 2026/27</title>
     <sub-title lang="en">Freiburg vs Hoffenheim</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">German/Soccer</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.2.hk" start="20261207143000 +0000" stop="20261207144900 +0000">
+  <programme channel="beIN.SPORTS.2.hk" start="20261207134500 +0000" stop="20261207144900 +0000">
     <title lang="en">Bundesliga Highlights 2026/27</title>
     <sub-title lang="en">Matchday 12</sub-title>
     <category lang="en">Sports</category>
@@ -9418,197 +9174,164 @@
     <category lang="en">Others/Match</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204082000 +0000" stop="20261204101000 +0000">
-    <title lang="en">UEFA Champions League 2026/27 E99 -Club Brugge vs Liverpool</title>
-    <sub-title lang="en">MD5</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261207163000 +0000" stop="20261207164900 +0000">
+    <title lang="en">Bundesliga Club Classic Archive -Bayern vs Leverkusen</title>
+    <sub-title lang="en">2023/24</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">UCL/Soccer/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">- MD5</episode-num>
+    <category lang="en">German/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
+    <episode-num system="onscreen">- 2023/24</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204101000 +0000" stop="20261204120000 +0000">
-    <title lang="en">UEFA Champions League 2026/27 E103 -PSG vs Roma</title>
-    <sub-title lang="en">MD5</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261207164900 +0000" stop="20261207174900 +0000">
+    <title lang="en">Bundesliga Highlights 2026/27</title>
+    <sub-title lang="en">Matchday 12</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">UCL/Soccer/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">- MD5</episode-num>
+    <category lang="en">German/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204120000 +0000" stop="20261204123000 +0000">
-    <title lang="en">Ligue 1 Highlights 2026/27</title>
-    <sub-title lang="en">MD 12</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261207174900 +0000" stop="20261207193000 +0000">
+    <title lang="en">IFF Men's World Floorball Championships 2026</title>
+    <sub-title lang="en">Sweden vs Czechia</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">LF1/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E12</episode-num>
+    <category lang="en">Others/Match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204123000 +0000" stop="20261204130000 +0000">
-    <title lang="en">Ligue 1 Preview 2026/27</title>
-    <sub-title lang="en">MD 13</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261207193000 +0000" stop="20261207200000 +0000">
+    <title lang="en">RIDE FEI Originals 2026</title>
+    <sub-title lang="en">Historic Horsewomen, Magnetic Menorcans &amp; Cobby Connemaras</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">LF1/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E13</episode-num>
+    <category lang="en">Others</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204130000 +0000" stop="20261204145000 +0000">
-    <title lang="en">Ligue 1 2026/27</title>
-    <sub-title lang="en">Auxerre vs Marseille</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261207200000 +0000" stop="20261207210000 +0000">
+    <title lang="en">Ferrari Challenge Europe Highlights 2026</title>
+    <sub-title lang="en">Barcelona Finals II</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">LF1/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E106</episode-num>
+    <category lang="en">Motorsports</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204145000 +0000" stop="20261204164000 +0000">
-    <title lang="en">Ligue 1 2026/27</title>
-    <sub-title lang="en">PSG vs Lorient</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261207210000 +0000" stop="20261207220000 +0000">
+    <title lang="en">Bundesliga Highlights 2026/27</title>
+    <sub-title lang="en">Matchday 12</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">LF1/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E105</episode-num>
+    <category lang="en">German/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204164000 +0000" stop="20261204165500 +0000">
-    <title lang="en">Ligue 1 Specials 2026/27</title>
-    <sub-title lang="en">French Rivalries: PSG vs Marseille</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">LF1/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E8</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204165500 +0000" stop="20261204190000 +0000">
-    <title lang="en">Super Lig 2026/27</title>
-    <sub-title lang="en">Galatasaray vs Rizespor</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261207220000 +0000" stop="20261207235000 +0000">
+    <title lang="en">Bundesliga 2 2026/27</title>
+    <sub-title lang="en">Karlsruher vs Holstein Kiel</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">International/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E53</episode-num>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204190000 +0000" stop="20261204193000 +0000">
-    <title lang="en">Ligue 1 Preview 2026/27</title>
-    <sub-title lang="en">MD 13</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261207235000 +0000" stop="20261208014000 +0000">
+    <title lang="en">Bundesliga 2026/27</title>
+    <sub-title lang="en">Leverkusen vs Monchengladbach</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">LF1/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E13</episode-num>
+    <category lang="en">German/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204193000 +0000" stop="20261204194000 +0000">
-    <title lang="en">Ligue 1 Specials 2026/27</title>
-    <sub-title lang="en">Greatest Matches: Rennes vs Marseille</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208014000 +0000" stop="20261208024000 +0000">
+    <title lang="en">Bundesliga Highlights 2026/27</title>
+    <sub-title lang="en">Matchday 12</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">LF1/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E14</episode-num>
+    <category lang="en">German/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204194000 +0000" stop="20261204214500 +0000">
-    <title lang="en">Ligue 1 2026/27</title>
-    <sub-title lang="en">Toulouse vs PSG</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208024000 +0000" stop="20261208043000 +0000">
+    <title lang="en">Bundesliga 2026/27</title>
+    <sub-title lang="en">Frankfurt vs Werder Bremen</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">LF1/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E109</episode-num>
+    <category lang="en">German/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204214500 +0000" stop="20261204221500 +0000">
-    <title lang="en">Mini Match - UEFA Europa League 2026/27 E21 -Olympiacos vs Milan</title>
-    <sub-title lang="en">MD5</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208043000 +0000" stop="20261208061900 +0000">
+    <title lang="en">Bundesliga 2026/27</title>
+    <sub-title lang="en">Freiburg vs Hoffenheim</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">UEL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">- MD5</episode-num>
+    <category lang="en">German/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204221500 +0000" stop="20261204224500 +0000">
-    <title lang="en">Mini Match - UEFA Europa League 2026/27 E22 -Celta Vigo vs Bournemouth</title>
-    <sub-title lang="en">MD5</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208061900 +0000" stop="20261208071900 +0000">
+    <title lang="en">Bundesliga Highlights 2026/27</title>
+    <sub-title lang="en">Matchday 12</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">UEL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">- MD5</episode-num>
+    <category lang="en">German/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204224500 +0000" stop="20261204231500 +0000">
-    <title lang="en">Mini Match - UEFA Europa League 2026/27 E23 -Crystal Palace vs Real Sociedad</title>
-    <sub-title lang="en">MD5</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208071900 +0000" stop="20261208090000 +0000">
+    <title lang="en">IFF Men's World Floorball Championships 2026</title>
+    <sub-title lang="en">Canada vs Denmark</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">UEL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">- MD5</episode-num>
+    <category lang="en">Others/Match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204231500 +0000" stop="20261204234000 +0000">
-    <title lang="en">Ligue 1 Specials 2026/27</title>
-    <sub-title lang="en">Ma Super Ligue 1 2026/27: Episode 4</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208090000 +0000" stop="20261208092500 +0000">
+    <title lang="en">HSBC SVNS Series 2027 -5th Place SF 2</title>
+    <sub-title lang="en">Cape Town Day 2, Men</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">LF1/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E16</episode-num>
+    <category lang="en">Rugby/Match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
+    <episode-num system="onscreen">- Cape Town Day 2, Men</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261204234000 +0000" stop="20261205013000 +0000">
-    <title lang="en">Super Lig 2026/27</title>
-    <sub-title lang="en">Galatasaray vs Rizespor</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208092500 +0000" stop="20261208095000 +0000">
+    <title lang="en">HSBC SVNS Series 2027 -Cup SF 1</title>
+    <sub-title lang="en">Cape Town Day 2, Women</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">International/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E53</episode-num>
+    <category lang="en">Rugby/Match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
+    <episode-num system="onscreen">- Cape Town Day 2, Women</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261205013000 +0000" stop="20261205020000 +0000">
-    <title lang="en">UEFA Champions League Magazine Show 2026/27</title>
-    <sub-title lang="en">MD6 Preview</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208095000 +0000" stop="20261208101900 +0000">
+    <title lang="en">HSBC SVNS Series 2027 -Cup SF 2</title>
+    <sub-title lang="en">Cape Town Day 2, Women</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">UCL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E14</episode-num>
+    <category lang="en">Rugby/Match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
+    <episode-num system="onscreen">- Cape Town Day 2, Women</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261205020000 +0000" stop="20261205030000 +0000">
-    <title lang="en">UEFA Europa/Conference League Magazine Show 2026/27</title>
-    <sub-title lang="en">UEL MD6 / UECL MD5 Preview</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208101900 +0000" stop="20261208120000 +0000">
+    <title lang="en">IFF Men's World Floorball Championships 2026</title>
+    <sub-title lang="en">Singapore vs Thailand</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">UEL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E6</episode-num>
+    <category lang="en">Others/Match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261205030000 +0000" stop="20261205031000 +0000">
-    <title lang="en">Ligue 1 Specials 2026/27</title>
-    <sub-title lang="en">Iconic Players: Kylian Mbappe</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208120000 +0000" stop="20261208121500 +0000">
+    <title lang="en">Bundesliga Club Classic Archive -Dortmund vs Bayern</title>
+    <sub-title lang="en">2023/24</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">LF1/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E6</episode-num>
+    <category lang="en">German/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
+    <episode-num system="onscreen">- 2023/24</episode-num>
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261205031000 +0000" stop="20261205032000 +0000">
-    <title lang="en">Ligue 1 Specials 2026/27</title>
-    <sub-title lang="en">Iconic Players: Neymar Jr</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208121500 +0000" stop="20261208131500 +0000">
+    <title lang="en">HSBC SVNS Series Highlights 2027</title>
+    <sub-title lang="en">Cape Town</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">LF1/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E9</episode-num>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261205032000 +0000" stop="20261205035000 +0000">
-    <title lang="en">Mini Match - UEFA Europa League 2026/27 E21 -Olympiacos vs Milan</title>
-    <sub-title lang="en">MD5</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208131500 +0000" stop="20261208134900 +0000">
+    <title lang="en">Mini Match - Bundesliga 2026/27</title>
+    <sub-title lang="en">Schalke vs Dortmund</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">UEL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">- MD5</episode-num>
+    <category lang="en">German/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261205035000 +0000" stop="20261205054000 +0000">
-    <title lang="en">UEFA Champions League 2026/27 E102 -Lille vs Bayern</title>
-    <sub-title lang="en">MD5</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208134900 +0000" stop="20261208153000 +0000">
+    <title lang="en">IFF Men's World Floorball Championships 2026</title>
+    <sub-title lang="en">Czechia vs Slovakia</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">UCL/Soccer/Match</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">- MD5</episode-num>
+    <category lang="en">Others/Match</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261205054000 +0000" stop="20261205073000 +0000">
-    <title lang="en">Ligue 1 2026/27</title>
-    <sub-title lang="en">Toulouse vs PSG</sub-title>
+  <programme channel="beIN.SPORTS.2.hk" start="20261208153000 +0000" stop="20261208163000 +0000">
+    <title lang="en">HSBC SVNS Series Highlights 2027</title>
+    <sub-title lang="en">Cape Town</sub-title>
     <category lang="en">Sports</category>
-    <category lang="en">LF1/Match/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E109</episode-num>
-  </programme>
-  <programme channel="beIN.SPORTS.3.hk" start="20261205073000 +0000" stop="20261205080000 +0000">
-    <title lang="en">UEFA Champions League Magazine Show 2026/27</title>
-    <sub-title lang="en">MD6 Preview</sub-title>
-    <category lang="en">Sports</category>
-    <category lang="en">UCL/Soccer</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
-    <episode-num system="onscreen">E14</episode-num>
+    <category lang="en">Rugby</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch639_160_115" />
   </programme>
   <programme channel="beIN.SPORTS.3.hk" start="20261205080000 +0000" stop="20261205103000 +0000">
     <title lang="en">Gran Turismo World Series 2026</title>
@@ -9963,6 +9686,302 @@
     <sub-title lang="en">MD5</sub-title>
     <category lang="en">Sports</category>
     <category lang="en">UEL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207163000 +0000" stop="20261207170000 +0000">
+    <title lang="en">Mini Match - UEFA Europa League 2026/27 E22 -Celta Vigo vs Bournemouth</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UEL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207170000 +0000" stop="20261207173000 +0000">
+    <title lang="en">Mini Match - UEFA Europa League 2026/27 E23 -Crystal Palace vs Real Sociedad</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UEL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207173000 +0000" stop="20261207180000 +0000">
+    <title lang="en">Mini Match - UEFA Europa League 2026/27 E24 -Juventus vs Omonoia</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UEL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207180000 +0000" stop="20261207183000 +0000">
+    <title lang="en">Mini Match - UEFA Europa League 2026/27 E25 -Lyon vs Lillestrom</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UEL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207183000 +0000" stop="20261207190000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E49 -Galatasaray vs Aston Villa</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207190000 +0000" stop="20261207193000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E50 -Arsenal vs Dortmund</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207193000 +0000" stop="20261207200000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E51 -Man City vs Napoli</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207200000 +0000" stop="20261207203000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E52 -Real Madrid vs PSV</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207203000 +0000" stop="20261207210000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E53 -Sabah FK vs Barcelona</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207210000 +0000" stop="20261207213000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E54 -Club Brugge vs Liverpool</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207213000 +0000" stop="20261207220000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E55 -Inter vs Stuttgart</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207220000 +0000" stop="20261207223000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E56 -Lille vs Bayern</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207223000 +0000" stop="20261207230000 +0000">
+    <title lang="en">Ligue 1 Highlights 2026/27</title>
+    <sub-title lang="en">MD 13</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">LF1/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207230000 +0000" stop="20261207233000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E57 -PSG vs Roma</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261207233000 +0000" stop="20261208000000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E58 -Sporting vs Man United</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208000000 +0000" stop="20261208015000 +0000">
+    <title lang="en">TotalEnergies CAF Champions League 2026/27</title>
+    <sub-title lang="en">Horoya vs Pyramids FC</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">International/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">E15</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208015000 +0000" stop="20261208034000 +0000">
+    <title lang="en">TotalEnergies CAF Champions League 2026/27</title>
+    <sub-title lang="en">FC Nouadhibou vs ES Tunis</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">International/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">E16</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208034000 +0000" stop="20261208053000 +0000">
+    <title lang="en">TotalEnergies CAF Confederation Cup 2026/27</title>
+    <sub-title lang="en">ASKO Kara vs Al Ahly SC</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">International/Match/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">E15</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208053000 +0000" stop="20261208063000 +0000">
+    <title lang="en">UEFA Europa/Conference League Magazine Show 2026/27</title>
+    <sub-title lang="en">UEL MD6 / UECL MD5 Preview</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UEL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">E6</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208063000 +0000" stop="20261208070000 +0000">
+    <title lang="en">Mini Match - UEFA Europa League 2026/27 E21 -Olympiacos vs Milan</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UEL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208070000 +0000" stop="20261208073000 +0000">
+    <title lang="en">Mini Match - UEFA Europa League 2026/27 E22 -Celta Vigo vs Bournemouth</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UEL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208073000 +0000" stop="20261208080000 +0000">
+    <title lang="en">Mini Match - UEFA Europa League 2026/27 E23 -Crystal Palace vs Real Sociedad</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UEL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208080000 +0000" stop="20261208083000 +0000">
+    <title lang="en">Mini Match - UEFA Europa League 2026/27 E24 -Juventus vs Omonoia</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UEL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208083000 +0000" stop="20261208090000 +0000">
+    <title lang="en">Mini Match - UEFA Europa League 2026/27 E25 -Lyon vs Lillestrom</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UEL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208090000 +0000" stop="20261208093000 +0000">
+    <title lang="en">Ligue 1 Highlights 2026/27</title>
+    <sub-title lang="en">MD 13</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">LF1/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208093000 +0000" stop="20261208100000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E51 -Man City vs Napoli</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208100000 +0000" stop="20261208103000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E51 -Man City vs Napoli</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208103000 +0000" stop="20261208110000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E52 -Real Madrid vs PSV</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208110000 +0000" stop="20261208113000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E53 -Sabah FK vs Barcelona</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208113000 +0000" stop="20261208120000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E54 -Club Brugge vs Liverpool</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208120000 +0000" stop="20261208123000 +0000">
+    <title lang="en">Ligue 1 Highlights 2026/27</title>
+    <sub-title lang="en">MD 13</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">LF1/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208123000 +0000" stop="20261208130000 +0000">
+    <title lang="en">UEFA Champions League Magazine Show 2026/27</title>
+    <sub-title lang="en">MD6 Preview</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">E14</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208130000 +0000" stop="20261208133000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E55 -Inter vs Stuttgart</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208133000 +0000" stop="20261208140000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E56 -Lille vs Bayern</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208140000 +0000" stop="20261208143000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E57 -PSG vs Roma</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208143000 +0000" stop="20261208150000 +0000">
+    <title lang="en">Mini Match - UEFA Champions League 2026/27 E58 -Sporting vs Man United</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
+    <episode-num system="onscreen">- MD5</episode-num>
+  </programme>
+  <programme channel="beIN.SPORTS.3.hk" start="20261208150000 +0000" stop="20261208165000 +0000">
+    <title lang="en">UEFA Champions League 2026/27 E96 -Sabah FK vs Barcelona</title>
+    <sub-title lang="en">MD5</sub-title>
+    <category lang="en">Sports</category>
+    <category lang="en">UCL/Soccer/Match</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch643_160_115" />
     <episode-num system="onscreen">- MD5</episode-num>
   </programme>
